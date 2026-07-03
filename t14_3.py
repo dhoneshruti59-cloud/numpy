@@ -1,0 +1,10 @@
+import numpy as np
+matrix=np.random.randint(20,81,(4,5))
+print("Matrix:",matrix)
+print("Minimum value:",matrix.min())
+print("Maximum value:",matrix.max())
+print("Sum of all elements:",matrix.sum())
+print("Mean of elements:",matrix.mean())
+print("Standard Deviation:",matrix.std())
+print("Sum of each row:",matrix.sum(axis=1))
+print("Sum of each column:",matrix.sum(axis=0))
