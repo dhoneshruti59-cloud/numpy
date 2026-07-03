@@ -1,0 +1,11 @@
+import numpy as np
+matrix=np.random.randn(6,6)
+print("Matrix:",matrix)
+print("\nShape:",matrix.shape)
+print("\nSize:",matrix.size)
+print("\nDataType:",matrix.dtype)
+print("\nIndex of Minimum value:",matrix.argmin())
+print("\nIndex of Maximum value:",matrix.argmax())
+print("\nExtract top left 3x3 submatrix:",matrix[:3,:3])
+print("\nReplace all negative numbers with absolute values:",np.abs(matrix))
+print("\nMean of modified matrix:",np.mean(np.abs(matrix)))

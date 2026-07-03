@@ -1,0 +1,11 @@
+import numpy as np
+a = np.array([10, 20, 30, 40])
+b = np.array([1, 2, 3, 4])
+print("Array a:", a)
+print("Array b:", b)
+print("\nAddition:", a + b)
+print("\nSubtraction:", a - b)
+print("\nMultiplication:", a * b)
+print("\nDivision:", a / b)
+print("\nElement wise power:",a**b)
+print("\nModulo operation:",a%b)
